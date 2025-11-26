@@ -23,7 +23,7 @@ If you want to change or add additional API types to the plugin, you will need t
 
 ## Note about API hub fingerprints
 
-When creating or importing APIs via the plugin framework, API hub uses the concept of a "fingerprint" to uniquely identify APIs. When a plugin source imports API data, the fingerprint provided is used to determine if the API is a new API, or an update to an existing API. If you have existing plugin sources configured in your API hub, you will need to ensure the fingerprint is consistent across all plugin sources to avoid duplicate APIs. You can use the `Fingerprint` property in the `APIMetadata` struct to define this. This implementation uses the API `metadata.uid` from Backstage as the fingerprint.
+When creating or importing APIs via the plugin framework, API hub uses the concept of a "fingerprint" to uniquely identify APIs. When a plugin source imports API data, the fingerprint provided is used to determine if the API is a new API, or an update to an existing API. If you have existing plugin sources configured in your API hub, you will need to ensure the fingerprint is consistent across all plugin sources to avoid duplicate APIs. You can use the `Fingerprint` property in the `apiMetadata` object to define this. This implementation uses the API `metadata.uid` from Backstage as the fingerprint.
 
 ## Prerequisites
 
